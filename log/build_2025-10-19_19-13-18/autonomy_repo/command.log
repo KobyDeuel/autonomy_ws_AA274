@@ -1,0 +1,6 @@
+Invoking command in '/home/koby/autonomy_ws/build/autonomy_repo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/koby/autonomy_ws/src/autonomy_repo -DCMAKE_INSTALL_PREFIX=/home/koby/autonomy_ws/install/autonomy_repo
+Invoked command in '/home/koby/autonomy_ws/build/autonomy_repo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/koby/autonomy_ws/src/autonomy_repo -DCMAKE_INSTALL_PREFIX=/home/koby/autonomy_ws/install/autonomy_repo
+Invoking command in '/home/koby/autonomy_ws/build/autonomy_repo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/koby/autonomy_ws/build/autonomy_repo -- -j32 -l32
+Invoked command in '/home/koby/autonomy_ws/build/autonomy_repo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/koby/autonomy_ws/build/autonomy_repo -- -j32 -l32
+Invoking command in '/home/koby/autonomy_ws/build/autonomy_repo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/koby/autonomy_ws/build/autonomy_repo
+Invoked command in '/home/koby/autonomy_ws/build/autonomy_repo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/koby/autonomy_ws/build/autonomy_repo
